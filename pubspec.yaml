@@ -42,9 +42,18 @@ dependencies:
 
   flutter_secure_storage: ^9.2.2
   shared_preferences: ^2.2.3
-
-  # optional but recommended:
+  font_awesome_flutter: ^10.7.0
   uuid: ^4.4.2
+  media_kit: ^1.2.6
+  media_kit_video: ^2.0.1
+  media_kit_libs_video: ^1.0.7
+
+  videomatpb:
+    git:
+      url: https://github.com/NickTaporuk/social_discovery_grpc_kit.git
+      path: videomatpb
+      ref: develop
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -61,7 +70,8 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
-
+#  assets:
+#    - examples/
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
   # the material Icons class.
